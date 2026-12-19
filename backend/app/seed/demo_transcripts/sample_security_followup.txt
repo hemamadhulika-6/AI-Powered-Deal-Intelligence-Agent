@@ -1,0 +1,4 @@
+Customer: We need a 25% discount to move forward this quarter.
+Rep: Rather than discounting, let us explore phased pricing starting with your core division.
+Customer: Our Security Officer requires EU data residency documentation before sign-off.
+Rep: I will send the verified security documentation today.

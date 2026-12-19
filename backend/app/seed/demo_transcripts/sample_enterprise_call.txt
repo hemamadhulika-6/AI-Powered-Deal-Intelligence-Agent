@@ -1,0 +1,6 @@
+Customer: Your enterprise tier price of $120k exceeds our Q1 budget.
+Rep: Let me explain the long-term value and ROI across your three regional teams.
+Customer: We are also comparing with ApexCloud as an alternative.
+Rep: I will send a fair capability comparison matrix by 2026-12-20.
+Customer: Our IT Manager has data security and SOC 2 compliance concerns; CFO approval is pending.
+Rep: Here is our SOC 2 documentation and let us schedule a brief executive call with your CFO.
